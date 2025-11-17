@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Тёмный Архив</title>
+  <style>
+    body { background: #000; color: #f00; font-family: 'Courier New', monospace; text-align:center; }
+    h1 { font-size: 3em; animation: flicker 1s infinite; }
+    @keyframes flicker { 0% { opacity:1; } 50% { opacity:0.4; } 100% { opacity:1; } }
+    a.hidden { color: transparent; position:absolute; top:10px; left:10px; }
+    a.hidden:hover { color: #0f0; }
+  </style>
+</head>
+<body>
+  <h1>Тёмный Архив</h1>
+  <p>Ты вошёл туда, куда не должен был…</p>
+  <p>Следуй за шёпотом и собирай все подсказки.</p>
+
+  <!-- Первая подсказка -->
+  <!-- RU -->
+
+  <!-- Скрытая ссылка на следующую страницу -->
+  <a href="hidden1.html" class="hidden">.</a>
+</body>
+</html>
